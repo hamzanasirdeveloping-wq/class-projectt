@@ -1,0 +1,7 @@
+StudentID,Name,final_Score,study_hour,age,Medu,Fedu,studytime,failures,absences,G1,G2
+101,hamza,85.0,9,16,4,3,3,0,2,14,15
+102,yehya,,8,17,2,2,2,1,5,11,12
+103,efrata,92.0,5,16,3,2,2,0,0,16,17
+104,ahmed,78.0,8,18,1,1,1,2,8,10,11
+105,mebruk,,6,17,4,3,3,0,3,13,14
+106,muhammed,88.0,2,16,2,4,1,1,6,12,13

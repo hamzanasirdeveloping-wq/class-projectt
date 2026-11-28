@@ -1,0 +1,15 @@
+{
+  "target": "final_Score",
+  "features": [
+    "study_hour",
+    "age",
+    "Medu",
+    "Fedu",
+    "studytime",
+    "failures",
+    "absences",
+    "G1",
+    "G2"
+  ],
+  "training_rows": 4
+}
